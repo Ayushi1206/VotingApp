@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KodNest Premium Build System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="design-system.css">
+</head>
+<body>
+  
+  <div class="page-container">
+    
+    <!-- TOP BAR -->
+    <div class="top-bar">
+      <div class="top-bar__project">Project Name</div>
+      <div class="top-bar__progress">Step 1 / 5</div>
+      <div class="top-bar__status">In Progress</div>
+    </div>
+
+    <!-- CONTEXT HEADER -->
+    <div class="context-header">
+      <h1 class="context-header__title">Design System Reference</h1>
+      <p class="context-header__subtitle">A calm, intentional foundation for building serious B2C products</p>
+    </div>
+
+    <!-- MAIN WORKSPACE -->
+    <div class="workspace">
+      
+      <!-- PRIMARY WORKSPACE (70%) -->
+      <div class="workspace__primary">
+        
+        <div class="card">
+          <h3 class="card__title">Typography Example</h3>
+          <div class="card__content">
+            <h2>This is a heading</h2>
+            <p>This is body text demonstrating the clean sans-serif font at 18px with generous line-height. The maximum width is constrained to 720px for optimal readability. No decorative fonts, no random sizes.</p>
+            <p>Every element follows the spacing system: 8px, 16px, 24px, 40px, 64px. Whitespace is intentional.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card__title">Button Examples</h3>
+          <div class="card__content">
+            <div class="btn-group">
+              <button class="btn btn-primary">Primary Action</button>
+              <button class="btn btn-secondary">Secondary Action</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card__title">Input Example</h3>
+          <div class="card__content">
+            <input type="text" class="input" placeholder="Enter text here">
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card__title">Error State Example</h3>
+          <div class="card__content">
+            <div class="error-message">
+              <div class="error-message__title">Connection failed</div>
+              <div class="error-message__text">The server could not be reached. This might be due to network connectivity.</div>
+              <div class="error-message__action">Check your connection and try again</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card__title">Empty State Example</h3>
+          <div class="card__content">
+            <div class="empty-state">
+              <div class="empty-state__title">No projects yet</div>
+              <div class="empty-state__text">Create your first project to get started</div>
+              <button class="btn btn-primary">Create Project</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- SECONDARY PANEL (30%) -->
+      <div class="workspace__secondary">
+        <div class="panel">
+          
+          <div class="panel__section">
+            <div class="panel__heading">Step Explanation</div>
+            <p class="panel__text">This panel provides context and guidance for each step. Instructions are clear and concise.</p>
+          </div>
+
+          <div class="panel__section">
+            <div class="panel__heading">Prompt</div>
+            <div class="prompt-box">
+              <div class="prompt-box__content">Create a landing page with hero section and feature cards</div>
+            </div>
+            <div class="btn-group">
+              <button class="btn btn-secondary">Copy</button>
+              <button class="btn btn-primary">Build in Lovable</button>
+            </div>
+          </div>
+
+          <div class="panel__section">
+            <div class="panel__heading">Actions</div>
+            <div class="btn-group">
+              <button class="btn btn-secondary">It Worked</button>
+              <button class="btn btn-secondary">Error</button>
+              <button class="btn btn-secondary">Add Screenshot</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PROOF FOOTER -->
+    <div class="proof-footer">
+      <div class="proof-footer__title">Proof of Completion</div>
+      <div class="proof-checklist">
+        <div class="proof-item">
+          <div class="proof-item__checkbox"></div>
+          <div class="proof-item__label">UI Built</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-item__checkbox"></div>
+          <div class="proof-item__label">Logic Working</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-item__checkbox proof-item__checkbox--checked"></div>
+          <div class="proof-item__label">Test Passed</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-item__checkbox"></div>
+          <div class="proof-item__label">Deployed</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
